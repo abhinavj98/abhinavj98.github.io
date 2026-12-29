@@ -9,13 +9,14 @@ name:
   pronunciation: 'Uh-bin-uhv'
   pronouns: he/him
 postnominals:
-  - PhD Candidate
+  - PhD
 status:
   icon: "🤖"
-role: PhD Candidate in Robotics
+role: Reinforcement Learning Engineer, Grasping at Persona AI
 bio: |
-  Soon-to-be Ph.D. graduate in Robotics and AI researcher specializing in robotic mamipulation. Skilled in complex simulation design
-  using Isaac Sim and Isaac Lab, and sim-to-real transfer for unstructured, real-world orchard environments.
+  Robotics and AI researcher with a Ph.D. in Robotics from Oregon State University, defended on November 30, 2026.
+  Skilled in complex simulation design using Isaac Sim and Isaac Lab, reinforcement learning for grasping,
+  and sim-to-real transfer for unstructured, real-world environments.
   Expertise in creating novel RL algorithms, applying Deep Reinforcement Learning and Imitation Learning to deploy robust manipulation
   policies on physical robotic platforms. Recognized for research contributions in top-tier conferences
   (ICRA, CVPR, AAAI), with proven experience in synthetic data generation and training RL, generative AI,
@@ -53,9 +54,9 @@ education:
       Advisors: Dr. Cindy Grimm and Dr. Stefan Lee.
       Courses: Deep Learning, Learning Based Control, Natural Language Processing, Kinematics/Dynamics. GPA: 3.91/4
     button:
-      text: Download Resume
-      url: /uploads/resume_1.pdf
-      icon: hero/arrow-down-tray
+      text: View dissertation
+      url: https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/dv140371c?locale=en
+      icon: hero/document-text
   - degree: MS in Robotics, Minor in AI
     institution: Oregon State University
     start: 2021
@@ -72,9 +73,15 @@ education:
       Capstone: Birding - Generative Adversarial Networks to convert text description to bird images. (Language conditioned Image generation)
 
 experience:
+  - role: Reinforcement Learning Engineer, Grasping
+    org: Persona AI
+    start: 2026-12-01
+    summary: |
+      Developing reinforcement learning systems for robotic grasping.
   - role: Graduate Research Assistant — Robotic Manipulation & Control
     org: Oregon State University
     start: 2021-12-01
+    end: 2026-11-30
     summary: |
       Engineered a comprehensive learning pipeline for complex robotic manipulation utilizing simulation design, reinforcement learning, and synthetic data generation. Formulated a novel hybrid RL method integrating suboptimal expert data, outperforming naive PPO and Imitation Learning baselines by a statistically significant 6%. Trained and deployed a visual servoing policy for a UR5 using Deep RL (PPO), achieving >50% success in unstructured physical environments. Improved target fruit detection accuracy by 27% (96% success rate) using SAM2 and a custom YOLO model. Deployed policies via ROS2 and MoveIt!, reducing experimentation time by 80% via Behavior Trees.
     button:
